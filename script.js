@@ -1,5 +1,5 @@
 const API =
-"https://advait8370.github.io/Starbound-Stories-Bookstore/books.json";
+"https://starbound-stories-bookstore.vercel.app/books.json";
 
 let books = [];
 
